@@ -3,7 +3,7 @@ services:
     image: dockurr/windows
     container_name: windows
     environment:
-      VERSION: "8e"
+      VERSION: "https://releases.ubuntu.com/26.04.1/ubuntu-26.04.1-desktop-amd64.iso"
     devices:
       - /dev/kvm
       - /dev/net/tun
